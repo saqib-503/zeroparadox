@@ -8,7 +8,7 @@ export const DOMAIN = (
 ).replace(/\/$/, "");
 
 export const CONTACT_INFO = {
-  email: "hello@zeroparadox.com",
+  email: "zeroparadoxbyme@gmail.com",
 };
 
 export const NAV_LINKS = [

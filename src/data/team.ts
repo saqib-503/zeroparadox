@@ -28,6 +28,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
     bio: "Leads engineering teams, cloud infrastructure design, and core tech stack decisions.",
     initials: "CT",
     avatarColor: "from-violet-600 to-purple-600",
+    image: "/saqib-javed.jpg",
   },
   {
     id: "ghulam-mustafa",
